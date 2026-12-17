@@ -1,0 +1,14 @@
+============= Github commands Basics ===============
+Make sure git has been installed
+
+------------ Initialise git --------------
+ cmd > git init .       # Navigate to the project path in cmd and type that command
+
+----------- Status check --------------
+ cmd > git Status
+
+----------- Add to stage -------------
+ cmd > git add .
+
+---------- Commit -------------------
+ cmd > git commit -m "Commit No.x"

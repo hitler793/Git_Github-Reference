@@ -1,0 +1,5 @@
+============= How to commit a project to Git ================
+
+> git add .
+> commit -m "This is commit x"
+> git push
