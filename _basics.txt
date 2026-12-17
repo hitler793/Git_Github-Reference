@@ -12,3 +12,6 @@ Make sure git has been installed
 
 ---------- Commit -------------------
  cmd > git commit -m "Commit No.x"
+
+--------- Check commit logs --------
+ cmd > git log --oneline
